@@ -171,6 +171,7 @@ local invisible_land_mine_prototype = {
 	is_military_target = false,
 
 	-- LandMinePrototype
+	timeout = 0,
 	trigger_radius = 0,
 	force_die_on_attack = false,
 	trigger_collision_mask = { layers = {} },
