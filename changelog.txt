@@ -1,7 +1,8 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.6.8
 Date: ????
-  Changes:
+  Bugfixes:
+    - Fixed an issue where circuit-detection mines were being given the default land mine initial timeout.
 ---------------------------------------------------------------------------------------------------
 Version: 0.6.7
 Date: 2026-10-22
