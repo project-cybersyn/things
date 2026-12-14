@@ -264,9 +264,12 @@ local function create_invisible_raw(surface, prototype_name, create_args)
 	create_args.move_stuck_players = true
 	create_args.preserve_ghosts_and_corpses = true
 
-	return surface.create_entity(
-		create_args --[[@as LuaSurface.create_entity_param]]
-	)
+	local e =
+		surface.create_entity(create_args --[[@as LuaSurface.create_entity_param]])
+
+	if e then e.destructible = false end
+
+	return e
 end
 lib.create_invisible_raw = create_invisible_raw
 
